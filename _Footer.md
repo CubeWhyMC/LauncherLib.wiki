@@ -1,0 +1,1 @@
+Hate coding? Get [LunarClient CN](https://github.com/cubewhy/LunarClient-CN)!
